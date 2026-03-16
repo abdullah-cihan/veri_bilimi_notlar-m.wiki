@@ -1,6 +1,6 @@
-````<html>
+<html>
 <body>
-<!--StartFragment--><html><head></head><body></p><hr><h1>NumPy ile Matris Çarpımı Örneği</h1><p>Bu sayfa, <strong>NumPy kullanarak iki matrisin çarpımını gerçekleştiren Python kodunun nasıl çalıştığını</strong> açıklar. Kodda rastgele oluşturulan giriş matrisi ile ağırlık matrisi çarpılarak yeni bir matris elde edilir.</p><h2>Kullanılan Teknoloji</h2><ul><li><p>NumPy</p></li><li><p>Python</p></li></ul><hr><h1>Kod</h1><pre><code class="language-python">import numpy as np
+<!--StartFragment--><html><head></head><body><p>Aşağıda verdiğin kod için <strong>GitHub Wiki sayfası</strong> şeklinde hazırlanmış bir dokümantasyon örneği var. Bunu doğrudan GitHub Wiki’ye veya <code inline="">README.md</code> içine koyabilirsin.</p><hr><h1>NumPy ile Matris Çarpımı Örneği</h1><p>Bu sayfa, <strong>NumPy kullanarak iki matrisin çarpımını gerçekleştiren Python kodunun nasıl çalıştığını</strong> açıklar. Kodda rastgele oluşturulan giriş matrisi ile ağırlık matrisi çarpılarak yeni bir matris elde edilir.</p><h2>Kullanılan Teknoloji</h2><ul><li><p>NumPy</p></li><li><p>Python</p></li></ul><hr><h1>Kod</h1><pre><code class="language-python">import numpy as np
 np.random.seed(42)
 
 girdiler = np.random.randint(1,10,size=(3,4))
@@ -37,6 +37,6 @@ sonuc | 3 x 5
 <hr><h1>Kullanım Alanları</h1><p>Bu yapı özellikle aşağıdaki alanlarda kullanılır:</p><ul><li><p>Yapay sinir ağları</p></li><li><p>Lineer cebir hesaplamaları</p></li><li><p>Veri bilimi</p></li><li><p>Makine öğrenmesi</p></li><li><p>Özellik dönüşümleri</p></li></ul><p>Özellikle <strong>yapay sinir ağlarında giriş matrisi ile ağırlık matrisinin çarpılması</strong> temel işlemlerden biridir.</p><hr><h1>Örnek Çalıştırma</h1><p>Kod çalıştırıldığında aşağıdaki gibi bir çıktı elde edilir:</p><pre><code>[[... ... ... ... ...]
  [... ... ... ... ...]
  [... ... ... ... ...]]
-</code></pre><p>Bu çıktı <strong>3x5 boyutunda yeni bir matristir.</strong></p><hr><p>İstersen sana ayrıca:</p><ul><li><p><strong>daha profesyonel GitHub Wiki versiyonu</strong></p></li><li><p><strong>diagramlı (matris görselli) wiki</strong></p></li><li><p><strong>yapay sinir ağı bağlantılı açıklamalı versiyon</strong></p></li><li><p><strong>Türkçe + İngilizce çift dilli wiki</strong></p></li></ul><p>da hazırlayabilirim. Çok daha iyi bir GitHub dokümantasyonu olur.</p></body></html><!--EndFragment-->
+</code></pre><p>Bu çıktı <strong>3x5 boyutunda yeni bir matristir.</p></body></html><!--EndFragment-->
 </body>
 </html>
