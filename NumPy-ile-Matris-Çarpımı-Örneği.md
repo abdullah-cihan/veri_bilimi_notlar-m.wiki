@@ -1,6 +1,6 @@
 <html>
 <body>
-<!--StartFragment--><html><head></head><body><p>Aşağıda verdiğin kod için <strong>GitHub Wiki sayfası</strong> şeklinde hazırlanmış bir dokümantasyon örneği var. Bunu doğrudan GitHub Wiki’ye veya <code inline="">README.md</code> içine koyabilirsin.</p><hr><h1>NumPy ile Matris Çarpımı Örneği</h1><p>Bu sayfa, <strong>NumPy kullanarak iki matrisin çarpımını gerçekleştiren Python kodunun nasıl çalıştığını</strong> açıklar. Kodda rastgele oluşturulan giriş matrisi ile ağırlık matrisi çarpılarak yeni bir matris elde edilir.</p><h2>Kullanılan Teknoloji</h2><ul><li><p>NumPy</p></li><li><p>Python</p></li></ul><hr><h1>Kod</h1><pre><code class="language-python">import numpy as np
+<!--StartFragment--><html><head></head><body><</h1><p>Bu sayfa, <strong>NumPy kullanarak iki matrisin çarpımını gerçekleştiren Python kodunun nasıl çalıştığını</strong> açıklar. Kodda rastgele oluşturulan giriş matrisi ile ağırlık matrisi çarpılarak yeni bir matris elde edilir.</p><h2>Kullanılan Teknoloji</h2><ul><li><p>NumPy</p></li><li><p>Python</p></li></ul><hr><h1>Kod</h1><pre><code class="language-python">import numpy as np
 np.random.seed(42)
 
 girdiler = np.random.randint(1,10,size=(3,4))
